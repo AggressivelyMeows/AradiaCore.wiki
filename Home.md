@@ -17,3 +17,20 @@ python -m pip install -r req.txt
 Where you installed the bot.
 
 Now your going to need a discord bot token. Go to [Discord Devs page](https://discordapp.com/developers/applications/me) and click the new app button. Click the "make a bot" button and copy the token from there. Then open up `config.json` in your bot folder and replace the "Bot token here" with that token.
+
+# Running the bot
+
+I have two files in the standard set up. One is the framework, the other is the main bot. bot.py is where you put your code.
+
+When running the bot, you __MUST__ run `bot.py`. I also have included some cool stuffs to get you started! :3 
+```
+Booting...
+AradiaBot
+------------
+Total servers: 369
+Total channels: 5518
+------------
+Prefix: !
+Running AradiaCore Version 0.6 - Private Alpha
+```
+^ Should see something like that (OFC the version stuff will be out of date by this time.)
