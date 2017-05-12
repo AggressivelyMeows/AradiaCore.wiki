@@ -14,4 +14,6 @@ Open your command line/terminal and do:
 ```py
 python -m pip install -r req.txt
 ```
-Where you installed the bot
+Where you installed the bot.
+
+Now your going to need a discord bot token. Go to [Discord Devs page](https://discordapp.com/developers/applications/me) and click the new app button. Click the "make a bot" button and copy the token from there. Then open up `config.json` in your bot folder and replace the "Bot token here" with that token.
